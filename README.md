@@ -26,11 +26,11 @@ The plugin also connects the Scovon MCP server at `https://scovon.com/mcp`, whic
 2. Connect Scovon under **Connectors** and sign in. In Claude Code, run `/mcp` and choose Scovon.
 3. Ask a question about an app.
 
-You need a Scovon account. A new account can start a 7-day trial with 15 credits and no card. Most reports use 1 to 6 credits. An idea check uses 10, and a publisher portfolio uses 25 and needs a Pro or Studio plan. Cached and empty results are free.
+You need a Scovon account. A new account can start a 7-day trial with 30 credits and no card. Most reports use 1 to 6 credits. An idea check uses 10, and a publisher portfolio uses 25 and needs a Pro or Studio plan. A Steam report uses 1 credit for the last 100 reviews or 3 for the last 500. Cached and empty results are free.
 
 ## What the reports do not show
 
-Scovon does not estimate downloads, revenue or search volume. Reports state the country, sample size and date, and mark missing data as unknown. Steam review reports are a personal-use pilot. Scovon is independent of Apple, Google and Valve.
+Scovon does not estimate downloads, revenue or search volume. Reports state the country, sample size and date, and mark missing data as unknown. Steam review reports are for personal use. Scovon is independent of Apple, Google and Valve.
 
 ## Data
 
