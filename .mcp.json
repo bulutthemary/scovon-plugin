@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scovon": {
+      "type": "http",
+      "url": "https://scovon.com/mcp"
+    }
+  }
+}

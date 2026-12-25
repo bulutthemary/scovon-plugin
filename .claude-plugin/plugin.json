@@ -1,0 +1,27 @@
+{
+  "name": "scovon",
+  "displayName": "Scovon App Research",
+  "version": "1.0.0",
+  "description": "App Store and Google Play research for Claude: read app reviews, check ASO keyword ranks, compare competitors, audit store pages, measure update impact and test app ideas with live data from 30 countries.",
+  "author": {
+    "name": "Scovon",
+    "url": "https://scovon.com"
+  },
+  "homepage": "https://scovon.com/mcp/",
+  "documentationUrl": "https://scovon.com/mcp/",
+  "supportUrl": "https://scovon.com/contact/",
+  "privacyPolicyUrl": "https://scovon.com/privacy/",
+  "termsOfServiceUrl": "https://scovon.com/terms/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "aso",
+    "app store",
+    "google play",
+    "app reviews",
+    "competitor analysis",
+    "keyword ranking",
+    "app intelligence",
+    "market research"
+  ]
+}
